@@ -2,10 +2,10 @@
 
 A practice repository for learning GitHub workflows.
 
-## Geting Started
+## Getting Started
 
-Clone this repositry and start exploring.
+Clone this repository and start exploring.
 
 ## Contributing
 
-Pull requests are welcme!
+Pull requests are welcome!
